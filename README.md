@@ -2,6 +2,10 @@
 
 Simply Spiked Lemonade variety pack retails for $26.99. During a recent promotion, the price is cut to $23.99. Suppose the demand at one store location was 1000 cases every 2 weeks before the promotion, and assume a unit cost of $17.4 per pack. Estimate the new demand after the price cut and compare the profitability.
 
+# Executive Summary
+
+
+
 # Back of the napkin math
 
 First, some quick math to get a rough gauge of how much more we'd have to sell to break even on profitability.
