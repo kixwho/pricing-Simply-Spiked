@@ -22,3 +22,5 @@ So we need to sell 455 more cases to break even on profitability.
 # Solution
 
 A single elasticity estimate can be misleading if it assumes customer behaviour is homogeneous across channels and purchasing contexts.
+
+A promotion can generate incremental volume without generating incremental contribution, even when the product is already positioned at a relatively high retail price.
