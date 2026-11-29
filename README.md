@@ -32,6 +32,8 @@ Outside of alcohol category, Target's widely-criticized location-based pricing s
 
 Second, a price elasticity is only valid within a bounded range, elasticity-based price optimization will only be valid when the model is properly constrained. As discussed in my [Quadratic Pricing Model](), the model is only useful when the minimum and maximum prices are realistic and consistent with consumer preferences.
 
+To illustrate this pitfall, I've extrapolated the demand model to find an optimal price without bounds. The model recommends pricing Simply Spiked at $48.15, almost 1.8X its original price!
+
 # Solution
 
 A single elasticity estimate can be misleading if it assumes customer behaviour is homogeneous across channels and purchasing contexts.
