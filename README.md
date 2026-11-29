@@ -34,6 +34,8 @@ Second, a price elasticity is only valid within a bounded range, elasticity-base
 
 To illustrate this pitfall, I've extrapolated the demand model to find an optimal price without bounds. The model recommends pricing Simply Spiked at $48.15, almost 1.8X its original price!
 
+<img width="160" height="52" alt="image" src="https://github.com/user-attachments/assets/d5801da1-340f-49a3-bfc5-b0b65184ac60" />
+
 # Solution
 
 A single elasticity estimate can be misleading if it assumes customer behaviour is homogeneous across channels and purchasing contexts.
