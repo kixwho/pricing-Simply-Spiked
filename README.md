@@ -1,10 +1,10 @@
 # Business Problem
 
-Simply Spiked Lemonade variety pack retails for $26.99. During a recent promotion, the price is cut to $23.99. Suppose the demand at one store location was 1000 cases per month before the promotion and assume a unit cost of $17.4 per pack. Estimate the new demand after the price cut and compare the profitability.
+Simply Spiked Lemonade variety pack retails for $26.99. During a recent promotion, the price is cut to $23.99. Suppose the demand at one store location was 1000 cases every 2 weeks before the promotion, and assume a unit cost of $17.4 per pack. Estimate the new demand after the price cut and compare the profitability.
 
 # Back of the napkin math
 
-First, some quick math to get a rough estimate of how much more we'd have to sell to break even on profitability.
+First, some quick math to get a rough gauge of how much more we'd have to sell to break even on profitability.
 
     Profit before promotion = 1000 × ($26.99 - $17.4)
                             = $9590
@@ -12,12 +12,25 @@ First, some quick math to get a rough estimate of how much more we'd have to sel
     Breakeven demand after promotion = 9590 ÷ ($23.99 - $17.4)
                                      = 1455 cases
 
-So we need to sell 455 more cases to break even on profitability.
+So we need to sell 455 more cases to break even.
 
-    Implied price elasticity = (455/1000) ÷ (-3/26.99)
+    Implied price elasticity = (Relative change in demand) ÷ (Relative change in price)
+                             = (455/1000) ÷ (-3/26.99)
                              ≈ -4.1
 
--4.1 is highly elastic. Foreign travel is estimated to have an elasticity of around -4. So right off the bat, breaking even looks like a tall order.
+-4.1 is highly elastic. For reference, foreign travel generally has a price elasticity of around -4. So right off the bat, breaking even looks like a tall order.
+
+# Fallacies of the Price Elasticity of Demand
+
+Most studies of price elasticities present an aggregated high-level average. E.g. foreign travel has a price elasticity of -4! I see two major pitfalls.
+
+First, the average hides the opportunity, and it is misleading to take the average as a static truism for the product category. Alcohol, for example, has markedly different price elasticities across on- and off-trade, with some categories showing 3X the price sensitivity on-prem!
+
+(On-trade alcohol consumption takes place at bars, restaurants, hotels etc. Off-trade includes channels such as liquor store or beer stores.)
+
+Outside of alcohol category, Target's widely-criticized location-based pricing strategy highlights the dynamic nature of consumers' willingness-to-pay for the same product. For this reason, I will use a sensitivity table with a range of price elasticities to model the new demand after Simply Spiked's price cut.
+
+Second, a price elasticity is only valid within a bounded range, elasticity-based price optimization will only be valid when the model is properly constrained. As discussed in my [Quadratic Pricing Model](), the model is only useful when the minimum and maximum prices are realistic and consistent with consumer preferences.
 
 # Solution
 
