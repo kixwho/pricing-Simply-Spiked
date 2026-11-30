@@ -28,7 +28,7 @@ So we need to sell 455 more cases to break even.
 
 Most studies of price elasticities present a static, aggregated average. E.g. foreign travel has a price elasticity of -4! I see two major pitfalls.
 
-First, the average hides the opportunity, and it is misleading to take the average as truism for the product category. Alcohol, for example, has markedly different price elasticities across on- and off-trade, with some categories showing 3X the price sensitivity on-prem!
+First, the average hides the opportunity, and it is misleading to take the average as truism for the product category. Alcohol, for example, has markedly different price elasticities across on- and off-trade, with some categories showing 3X the price sensitivity on-prem! Granularity is another factor. Brand-level demand can be considerably more elastic because consumers can switch brands.
 
 (On-trade alcohol consumption takes place at bars, restaurants, hotels etc. Off-trade includes channels such as liquor store or beer stores.)
 
