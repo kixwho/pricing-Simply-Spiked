@@ -24,7 +24,7 @@ So we need to sell 455 more cases to break even.
 
 -4.1 is highly elastic. For reference, foreign travel generally has a price elasticity of around -4. So right off the bat, breaking even looks like a tall order.
 
-# Fallacies of the Price Elasticity of Demand
+# Pitfalls in Price Elasticity of Demand
 
 Most studies of price elasticities present a static, aggregated average. E.g. foreign travel has a price elasticity of -4! I see two major pitfalls.
 
