@@ -41,7 +41,7 @@ To illustrate this pitfall, I've extrapolated the demand model to find an optima
 <img width="160" height="52" alt="image" src="https://github.com/user-attachments/assets/d5801da1-340f-49a3-bfc5-b0b65184ac60" />
 
 # Solution
-<img width="624" height="393" alt="image" src="https://github.com/user-attachments/assets/863cb247-c1c5-4b75-912d-52310fe90a05" />
+<img width="644" height="402" alt="image" src="https://github.com/user-attachments/assets/c31979ed-1d01-440a-a90e-1688304ea350" />
 
 <img width="655" height="234" alt="image" src="https://github.com/user-attachments/assets/84e149e8-6f41-4006-8a37-ae6edcdbda68" />
 
