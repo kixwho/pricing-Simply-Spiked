@@ -43,6 +43,9 @@ To illustrate this pitfall, I've extrapolated the demand model to find an optima
 # Solution
 <img width="624" height="393" alt="image" src="https://github.com/user-attachments/assets/863cb247-c1c5-4b75-912d-52310fe90a05" />
 
+<img width="655" height="234" alt="image" src="https://github.com/user-attachments/assets/84e149e8-6f41-4006-8a37-ae6edcdbda68" />
+
+
 A single elasticity estimate can be misleading if it assumes customer behaviour is homogeneous across channels and purchasing contexts.
 
 A promotion can generate incremental volume without generating incremental contribution, even when the product is already positioned at a relatively high retail price.
