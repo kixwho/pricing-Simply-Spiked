@@ -1,4 +1,4 @@
-<img width="806" height="105" alt="image" src="https://github.com/user-attachments/assets/b3f9609e-eadc-4364-8c24-cf29c0afa864" />
+<img width="826" height="105" alt="image" src="https://github.com/user-attachments/assets/b3fcdf1f-3513-4ab9-9bef-7a4fc32f50e7" />
 
 # Business Problem
 
