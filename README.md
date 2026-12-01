@@ -41,6 +41,7 @@ To illustrate this pitfall, I've extrapolated the demand model to find an optima
 <img width="160" height="52" alt="image" src="https://github.com/user-attachments/assets/d5801da1-340f-49a3-bfc5-b0b65184ac60" />
 
 # Solution
+<img width="624" height="393" alt="image" src="https://github.com/user-attachments/assets/863cb247-c1c5-4b75-912d-52310fe90a05" />
 
 A single elasticity estimate can be misleading if it assumes customer behaviour is homogeneous across channels and purchasing contexts.
 
