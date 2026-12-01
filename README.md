@@ -28,17 +28,16 @@ So we need to sell 455 more cases to break even.
 
 # Pitfalls in Price Elasticity of Demand
 
-Most studies of price elasticities present a static, aggregated average. E.g. foreign travel has a price elasticity of -4! I see two major pitfalls.
+Most studies of price elasticities present a static, aggregated average. E.g. foreign travel has a price elasticity of -4!
 
-First, the average hides the opportunity, and it is misleading to take the average as truism for the product category. Alcohol, for example, has markedly different price elasticities across on- and off-trade, with some categories showing 3X the price sensitivity on-prem! Granularity is another factor. Brand-level demand can be considerably more elastic because consumers can switch brands.
+I see two pitfalls. First, the average is like the 30,000-foot view that doesn't show you where profit opportunities live. 
+Alcohol, for example, has entirely different elasticities across on- and off-trade, with some categories showing [3X the price sensitivity](https://www.gov.uk/government/publications/estimation-of-price-elasticities-of-demand-for-alcohol-in-the-uk?utm_source=chatgpt.com) on-prem! (On-trade alcohol consumption takes place at bars, restaurants, hotels etc. Off-trade includes channels such as liquor stores.)
 
-(On-trade alcohol consumption takes place at bars, restaurants, hotels etc. Off-trade includes channels such as liquor store or beer stores.)
+Price elasticity is dynamic! Granularity matters. Location matters... To capture the complexity, I will use a sensitivity table covering a range of price elasticities to estimate the new demand after Simply Spiked's price cut.
 
-Outside of alcohol category, Target's widely-criticized location-based pricing strategy highlights the dynamic nature of consumers' willingness-to-pay for the same product. For this reason, I will use a sensitivity table with a range of price elasticities to model the new demand after Simply Spiked's price cut.
+Second, price elasticity is only valid within a range, and optimization only works when the model is properly constrained. As discussed in my [Quadratic Pricing Model](https://github.com/kixwho/pricing-optimization-1), realistic price bounds aren't just fine print; they reflect what consumers are actually willing to pay, and keep the math grounded in operational reality.
 
-Second, a price elasticity is only valid within a bounded range, elasticity-based price optimization will only be valid when the model is properly constrained. As discussed in my [Quadratic Pricing Model](), the model is only useful when the minimum and maximum prices are realistic and consistent with consumer preferences.
-
-To illustrate this pitfall, I've extrapolated the demand model to find an optimal price without bounds. [The model]() recommends pricing Simply Spiked at $48.15, almost 1.8X its original price!
+To illustrate this pitfall, I've extrapolated Simply Spiked's demand to find an optimal price without bounds. [This cursed model](https://github.com/kixwho/pricing-Simply-Spiked/blob/main/This%20lemonade%20costs%20%2448.15.ipynb) recommends pricing Simply Spiked at $48.15, almost 1.8X its original price!
 
 <img width="160" height="52" alt="image" src="https://github.com/user-attachments/assets/d5801da1-340f-49a3-bfc5-b0b65184ac60" />
 
