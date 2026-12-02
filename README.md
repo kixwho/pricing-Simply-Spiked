@@ -26,7 +26,7 @@ Looking closer at how the discount flows through the income statement, we again 
 
 <p>
 
-Within this unit economics framework, high cost is a bottleneck to Simply Spiked's profitability. The current surge in price of aluminum cans contributes to this margin compression. But there _are_ profit opportunities, and they reside outside of Simply Spiked's product family.
+Within this unit economics framework, high cost is a bottleneck to profitability. The current surge in price of aluminum cans contributes to this margin compression. But there _are_ profit opportunities, and they reside outside of Simply Spiked's product family.
 
 <p>
 
