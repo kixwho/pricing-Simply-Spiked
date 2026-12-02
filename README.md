@@ -14,11 +14,11 @@ Simply Spiked Lemonade variety pack retails for $26.99. During a recent promotio
 
 The table below shows change in profit after the promotion. Additional volume generated through the sale is not enough to compensate for the loss of margin.
 
-<img width="627" height="424" alt="image" src="https://github.com/user-attachments/assets/50af4896-9bc5-4b38-9e37-b002700ba6b8" />
+<img width="627" height="428" alt="image" src="https://github.com/user-attachments/assets/d7c7b97b-c35d-4d3c-abe8-3b69daf1d60d" />
 
 <p>
 
-One exception is the scenario circled in red, where a strong volume boost (27%) coupled with lower unit cost puts Simply Spiked on a path to profitability. This scenario is ambitious. It would require ≈27% cost improvement while promoting only in high elasticity contexts.
+One exception is the scenario circled in yellow, where a strong volume boost (27%) coupled with lower unit cost puts Simply Spiked on a path to profitability. This scenario is ambitious. It would require ≈27% cost improvement while promoting only in high elasticity contexts.
 
 <img width="655" height="234" alt="image" src="https://github.com/user-attachments/assets/84e149e8-6f41-4006-8a37-ae6edcdbda68" />
 
