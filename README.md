@@ -12,27 +12,25 @@ Simply Spiked Lemonade variety pack retails for $26.99. During a recent promotio
 
 # Solution
 
-The table below shows change in profit after the promotion. The additional volume generated through the sale is not enough to compensate for the loss of margin.
+The table below shows change in profit after the promotion. Additional volume generated through the sale is not enough to compensate for the loss of margin.
 
 <img width="627" height="424" alt="image" src="https://github.com/user-attachments/assets/50af4896-9bc5-4b38-9e37-b002700ba6b8" />
 
-The only exception is the cell circled in red, where a high volume boost (27%) coupled with lower unit cost puts Simply Spiked on a path to profitability. This scenario is ambitious. It would require ≈27% cost improvement while promoting only in high elasticity contexts.
+<p>
 
-<br>
-
-Looking closer at how the discount flows through the income statement, we again see a lift in sales volume, but not in profit.
+One exception is the scenario circled in red, where a strong volume boost (27%) coupled with lower unit cost puts Simply Spiked on a path to profitability. This scenario is ambitious. It would require ≈27% cost improvement while promoting only in high elasticity contexts.
 
 <img width="655" height="234" alt="image" src="https://github.com/user-attachments/assets/84e149e8-6f41-4006-8a37-ae6edcdbda68" />
 
-<p>
+Looking closer at how the discount impacts the bottom line, we again see a lift in sales but not in profit. Within this unit economics framework, high cost is a bottleneck to profitability. The current surge in prices of aluminum cans contributes to margin compression.
 
-Within this unit economics framework, high cost is a bottleneck to profitability. The current surge in price of aluminum cans contributes to this margin compression. But there _are_ profit opportunities, and they reside outside of Simply Spiked's product family.
+<br>
 
-<p>
+However, there _are_ profit opportunities, and they reside outside of Simply Spiked's product family.
 
-<img width="909" height="549" alt="image" src="https://github.com/user-attachments/assets/50055415-4b89-422f-b50a-56a425ed850d" />
+<img width="1006" height="600" alt="image" src="https://github.com/user-attachments/assets/96565370-5683-4f49-9b29-05694ca06b42" />
 
-The graph above shows how a product with higher elasticity can generate incremental profit, even within the current operational environment. Spirit products sold on-prem could be one such candidate.
+The heatmap above shows how a product with higher elasticity can generate incremental profit, even within the current operational environment. Spirit products sold on-prem could be one such candidate.
 
 # Parting Thoughts
 
