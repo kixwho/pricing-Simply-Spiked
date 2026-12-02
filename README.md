@@ -6,7 +6,9 @@ Simply Spiked Lemonade variety pack retails for $26.99. During a recent promotio
 
 # Executive Summary
 
-
+* **Unit Economics** - Incremental profitability skews negative and lift in sales does not translate into additional earnings.
+* **Promotion Threshold** - 27% minimum volume uplift, representing a price elasticity of 2.4 needed to achieve incremental profitability.
+* **Cost Target** - $12.74, or 27% below the $17.40 midpoint to offset price discounts.
 
 # Back-of-the-napkin Math
 
@@ -43,7 +45,7 @@ To illustrate this pitfall, I've extrapolated Simply Spiked's demand to find an 
 
 This table shows change in profit after the promotion. The overwhelming trend is negative, indicating that incremental volume generated through the promotion will not be enough to compensate for a loss of margin.
 
-<img width="644" height="402" alt="image" src="https://github.com/user-attachments/assets/c31979ed-1d01-440a-a90e-1688304ea350" />
+<img width="627" height="424" alt="image" src="https://github.com/user-attachments/assets/975f55f0-424a-4f4f-b312-2ad3094b8863" />
 
 The only exception is the very first cell on the left, where a high price elasticity coupled with reduced unit cost puts Simply Spiked on a path to profitability. This scenario is ambitious. It would require ≈27% cost reduction while promoting only in high elasticity contexts.
 
@@ -59,6 +61,6 @@ The graph above shows how a product with higher elasticity can generate incremen
 
 # Parting Thoughts
 
-For Simply Spiked, the road to profitability is challenging. But the goal isn't maximum profitability on every transaction, either. Maintaining accessible price points for all income levels, protecting core brands, staying relevant can create durable, long-term customer value.
+For Simply Spiked, the road to profitability is challenging. But the goal isn't maximum profitability on every transaction, either. Maintaining accessible price points for all income levels, protecting core brands, and staying relevant to everyday consumers do create durable, long-term customer value.
 
 Profitability matters. So does remaining a brand people can still afford to buy.
